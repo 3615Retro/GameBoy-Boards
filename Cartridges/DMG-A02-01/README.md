@@ -22,11 +22,11 @@ DMG-APEF-FRA : Pokemon - Pokemon - Version Bleue (France)
 DMG-APEI-ITA : Pokemon - Versione Blu (Italy)  
 DMG-APED-NOE : Pokemon - Blaue Edition (Germany) 
 
-DMG-APAI-ITA   : Pokemon - Versione Rossa (Italy)  
 DMG-APAF-FRA   : Pokemon - Version Rouge (France)  
+DMG-APAI-ITA   : Pokemon - Versione Rossa (Italy)  
 DMG-APAD-NOE   : Pokemon - Rote Edition (Germany)  
 
-DMG-APSF-FRA   : Pokemon - Version Jaune - Edition Speciale Pikachu (France) 
+DMG-APSF-FRA   : Pokemon - Version Jaune - Edition Speciale Pikachu (France)  
 DMG-APSI-ITA   : Pokemon - Versione Gialla - Speciale Edizione Pikachu (Italy)  
 DMG-APSD-NOE   : Pokemon - Gelbe Edition - Special Pikachu Edition (Germany)  
 DMG-APSU-EUR   : Pokemon - Yellow Version - Special Pikachu Edition (Europe)  
