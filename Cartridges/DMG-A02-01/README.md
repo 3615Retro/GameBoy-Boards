@@ -18,7 +18,7 @@ DMG-AZLF-FRA   : Legend of Zelda, The - Link's Awakening DX (France)
 DMG-AZLF-FRA   : Legend of Zelda, The - Link's Awakening DX (France)(Rev 1)  
 DMG-AZLE-USA-1 : Legend of Zelda, The - Link's Awakening DX (USA) (Rev 2)
 
-DMG-APEF-FRA : Pokemon - Pokemon - Version Bleue (France) 
+DMG-APEF-FRA : Pokemon - Pokemon - Version Bleue (France)  
 DMG-APEI-ITA : Pokemon - Versione Blu (Italy)  
 DMG-APED-NOE : Pokemon - Blaue Edition (Germany) 
 
