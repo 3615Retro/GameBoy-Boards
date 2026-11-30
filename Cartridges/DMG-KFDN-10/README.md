@@ -1,7 +1,7 @@
 <div align="center">
   <a href="DMG-KFDN-10_front.png">
-    <img src="DMG-KFDN-10_front.png" width="420px"/> 
-  </a>
+    <img src="DMG-KFDN-10_front.png" width="420px"/>
+  </a> 
   <a href="DMG-KFDN-10_back.png">
     <img src="DMG-KFDN-10_back.png" width="420px"/>
   </a>

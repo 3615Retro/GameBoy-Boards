@@ -1,7 +1,7 @@
 <div align="center">
   <a href="020309E4-01-1_front.png">
-    <img src="020309E4-01-1_front.png" width="420px"/> 
-  </a>
+    <img src="020309E4-01-1_front.png" width="420px"/>
+  </a> 
   <a href="020309E4-01-1_back.png">
     <img src="020309E4-01-1_back.png" width="420px"/>
   </a>
