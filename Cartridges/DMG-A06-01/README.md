@@ -15,4 +15,4 @@
 See more on : https://gbhwdb.gekkio.fi/cartridges/DMG-A06.html  
 
 ## Values of component :  
----
+R1   : 10 k Ω  
