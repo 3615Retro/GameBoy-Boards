@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="DMG-A02-01_front.png">
+  <a href="DMG-A08-01_front.png">
     <img src="DMG-A08-01_front.png" width="420px"/>
   </a> 
-  <a href="DMG-A02-01_back.png">
+  <a href="DMG-A08-01_back.png">
     <img src="DMG-A08-01_back.png" width="420px"/>
   </a>
 </div>
