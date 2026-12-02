@@ -11,6 +11,7 @@
 
 ## Known games using the board : 
 DMG-AAUP-EUR   : Pokemon - Gold Version (Europe)  
+DMG-AAUP-EUR-1 : Pokemon - Gold Version (Europe)  
 DMG-AAUF-FRA   : Pokemon - Version Or (France)  
 DMG-AAUD-NOE   : Pokemon - Goldene Edition (Germany)  
 DMG-AAUI-ITA   : Pokemon - Versione Oro (Italy)  
@@ -30,7 +31,7 @@ DMG-AAXE-USA   : Pokemon - Silver Version (USA)
 CGB-AAXK-KOR   : Pocket Monsters Eun (Korea)  
 
 CGB-BYTP-EUR   : Pokemon - Crystal Version (Europe)  
-CGB-BYTP-EUR   : Pokemon - Crystal Version (Europe) (Rev 1)  
+CGB-BYTP-EUR-1 : Pokemon - Crystal Version (Europe) (Rev 1)  
 CGB-BYTF-FRA   : Pokemon - Version Cristal (France)  
 CGB-BYTD-NOE   : Pokemon - Kristall-Edition (Germany)  
 CGB-BYTI-ITA   : Pokemon - Versione Cristallo (Italy)  
