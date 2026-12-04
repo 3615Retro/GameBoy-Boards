@@ -29,4 +29,4 @@ DMG-AAA-03
 See more on : https://gbhwdb.gekkio.fi/cartridges/AAAC.html  
   
 ## Values of component :  
--  
+_  
