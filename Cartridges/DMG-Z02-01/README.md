@@ -20,7 +20,7 @@ CGB-BLPP-EUU   : LEGO Alpha Team (Europe)
 DMG-BM6E-USA   : Mega Man Xtreme (USA, Europe)  
 CGB-AQYP-EUR   : Qix Adventure (Europe)  
 
-https://gbhwdb.gekkio.fi/cartridges/DMG-Z02.html  
+See more on : https://gbhwdb.gekkio.fi/cartridges/DMG-Z02.html  
 
 ## Values of component :
 R1   : 10 kΩ  
