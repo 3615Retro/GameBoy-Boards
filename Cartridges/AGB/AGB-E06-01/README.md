@@ -22,7 +22,7 @@ AGB-ANPJ-JPN     : Napoleon (Japan)
 AGB-ATMF-FRA     : Titi et les Bijoux Magiques (France)  
 AGB-ATMP-UKV     : Tweety and the Magic Gems (UK)  
 AGB-ATMH-HOL     : Tweety and the Magic Gems (Netherlands)  
-AGB-ATMH-NOE     : Tweety and the Magic Gems (Germany)  
+AGB-ATMD-NOE     : Tweety and the Magic Gems (Germany)  
 AGB-ATME-USA     : Tweety and the Magic Gems (USA)  
 
 See more on : https://gbhwdb.gekkio.fi/cartridges/AGB-E06.html  
